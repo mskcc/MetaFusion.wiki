@@ -13,11 +13,10 @@ This fork has edited the original metafusion code for production into our FORTE 
 Differences from original metafusion repo include:
 * Creation of gene_bed on v75.gtf
 * Specialized creation of gene_info file for FORTE
-* Removal excess scripts
 * Comments on logic
 * Reveal assigned transcript 
-* Edited Metafusion.sh script to become Metafusion_forte.sh
-  * Removal of excess scripts
+* Created Metafusion_forte.sh as master executor for FORTE specific inputs. Differs from original Metafusion.sh in the following:
+  * Removal of excess scripts we will not be running 
   * Script is now meant to be run in a docker environment
   * Scripts are executable
   * Identify chromosomes that do not exist in gene_bed, hold them out of metafusion
