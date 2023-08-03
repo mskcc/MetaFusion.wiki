@@ -15,7 +15,7 @@ Differences from original metafusion repo include:
 * Specialized creation of gene_info file for FORTE
 * Comments on logic
 * Reveal assigned transcript 
-* Created Metafusion_forte.sh as master executor for FORTE specific inputs. Differs from original Metafusion.sh in the following:
+* Created Metafusion_forte.sh as master executor for FORTE specific inputs (See mskcc/forte pipeline for script). Differs from original Metafusion.sh in the following:
   * Removal of excess scripts we will not be running 
   * Script is now meant to be run in a docker environment
   * Scripts are executable
