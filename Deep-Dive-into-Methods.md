@@ -6,8 +6,10 @@ Original authors provide a script as well to convert to CFF format, however init
 
 
 ## Reformat step:
-(In the Metafusion.sh script, this is meant to remove chromosomes that do not fit a standard chromosome format and change NAs in the strand column to ".".) [https://github.com/pintoa1-mskcc/MetaFusion/blob/27afe32eebe1e641d084802f940cff94bb100802/scripts/MetaFusion.sh#L82]
+[In the Metafusion.sh script, this is meant to remove chromosomes that do not fit a standard chromosome format and change NAs in the strand column to ".".](https://github.com/pintoa1-mskcc/MetaFusion/blob/27afe32eebe1e641d084802f940cff94bb100802/scripts/MetaFusion.sh#L82)
 However, this line of code does not sufficiently remove all chromosomes which may not exist in the bed file. This step has been rewritten in Metafusion_forte.sh to hold out fusions where at least 1 chromosome does not exist in the gene_bed file provided. 
+
+
 
 
 # Functionality Exceptions
