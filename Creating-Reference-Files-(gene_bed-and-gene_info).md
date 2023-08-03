@@ -1,7 +1,9 @@
 # Gene_Bed
 This file is generated from our desired final ensembl version (v75). All Metafusion annotation information, scoring, and transcript identifications will be from this file. This file will be used to convert as many of our fusions to a single ensembl version for clustering. 
 
-To create this file see `final_generate_v75_gene_bed.R`. Note: This script takes several hours as it is iterating over every transcript in the gtf
+To create this file see `final_generate_v75_gene_bed.R`. 
+
+**Note: This script takes several hours as it is iterating over every transcript in the gtf**
 
 Overview:
   1. Add introns to gtf [agat tool](https://github.com/NBISweden/AGAT), output gff3
