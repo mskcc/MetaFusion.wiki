@@ -23,6 +23,6 @@ Differences from original metafusion repo include:
   * Identify chromosomes that do not exist in gene_bed, hold them out of metafusion
   * Create a final CFF output, listing all fusions which belong to cis-sage.cluster and final.n#.cluster with all information metafusion utilized in scoring and annotation
 * Created make_cff_from_forte.R to convert StarFusion, Arriba and FusionCatcher outputs to CFF format.
-
+  * [make_cff_from_forte.R](https://github.com/pintoa1-mskcc/MetaFusion/blob/master/scripts/make_cff_from_forte.R), differs from the [standard CFF](https://github.com/ccmbioinfo/MetaFusion/wiki/metafusion-file-formats) format, instead assigning ENSG_ID to t_gene1 and t_gene2.
 
 
