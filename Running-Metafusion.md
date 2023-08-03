@@ -1,4 +1,4 @@
-To run Metafusion the way it is originally intended please follow steps detailed in [Metafusion Manual](https://github.com/ccmbioinfo/MetaFusion/wiki/metafusion_sop#structure-of-metafusion-command), using Metafusion.sh. 
+To run Metafusion the way it is originally intended please follow steps detailed in [Metafusion Manual](https://github.com/ccmbioinfo/MetaFusion/wiki/metafusion_sop#structure-of-metafusion-command), using Metafusion.sh. Please see [differences between this repo and original metafusion repo here](https://github.com/ccmbioinfo/MetaFusion/compare/master...pintoa1-mskcc:MetaFusion:master).  August 3rd 2023, primary differences are adding comments to logic, revealing assigned transcript and fixing a [bug](https://github.com/ccmbioinfo/MetaFusion/issues/11#issuecomment-1603141708) 
 
 For results comparable to FORTE Metafusion outputs, please see [Metafusion_forte.sh](https://github.com/mskcc/forte/blob/feature/make_cff/bin/Metafusion_forte.sh) and [custom script to add cluster and flag information](https://github.com/mskcc/forte/blob/feature/make_cff/bin/add_flags_and_cluster_information.R), and utilize the cmopipeline/metafusion container. 
 
