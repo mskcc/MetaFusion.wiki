@@ -15,13 +15,7 @@ Differences from original metafusion repo include:
 * Specialized creation of gene_info file for FORTE
 * Comments on logic
 * Reveal assigned transcript 
-* Created Metafusion_forte.sh as master executor for FORTE specific inputs (See mskcc/forte pipeline for script). Differs from original Metafusion.sh in the following:
-  * Removal of excess scripts we will not be running 
-  * Script is now meant to be run in a docker environment
-  * Scripts are executable
-  * Identify chromosomes that do not exist in gene_bed, hold them out of metafusion
-  * Create a final CFF output, listing all fusions which belong to cis-sage.cluster and final.n#.cluster with all information metafusion utilized in scoring and annotation
-* Created make_cff_from_forte.R to convert StarFusion, Arriba and FusionCatcher outputs to CFF format.
+* Created make_cff_from_forte.R to convert StarFusion, Arriba and FusionCatcher outputs to CFF format, original python script from Metafusion is not compatible with FORTE's specialized gene_info file.
   * [make_cff_from_forte.R](https://github.com/pintoa1-mskcc/MetaFusion/blob/master/scripts/make_cff_from_forte.R), differs from the [standard CFF](https://github.com/ccmbioinfo/MetaFusion/wiki/metafusion-file-formats) format, instead assigning ENSG_ID to t_gene1 and t_gene2.
 
 
