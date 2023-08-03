@@ -4,7 +4,7 @@ This file is generated from our desired final ensembl version (v75). All Metafus
 To create this file see `final_generate_v75_gene_bed.R`. Note: This script takes several hours as it is iterating over every transcript in the gtf
 
 Overview:
-  1. Add introns to gtf (agat tool), output gff3
+  1. Add introns to gtf [agat tool](https://github.com/NBISweden/AGAT), output gff3
   2. gff2bed convert gff3 to bed file
   3. For every transcript id in our bed file, assign indexes to region iterating over introns and reformat region information to Metafusion accepted format
       * CDS becomes cds
