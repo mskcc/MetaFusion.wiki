@@ -76,7 +76,7 @@ Column Description:
 Any adjacent noncoding, samegene and readthrough events that may have biological significance. Same formatting as Final.n#.cluster, except additional first column called "TEST". 
 
 
-### Metafusion FusionCategory description
+# Metafusion FusionCategory description
 ![Metafusion, Bioinformatics Vol 37, Issue 19, October 2021](https://github.com/pintoa1-mskcc/MetaFusion/assets/90696363/9a4192f0-8287-4873-abbb-a1beceff7054)
 
 CodingFusion: two genes which have a coding region in the gene_bed file. DOES NOT MEAN IT WILL PRODUCE PROTEIN
